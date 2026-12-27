@@ -1,0 +1,2 @@
+# solid-eureka
+Claude ultra 
